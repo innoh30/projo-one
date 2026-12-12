@@ -1547,3 +1547,6 @@ textarea.form-control { resize: vertical; min-height: 120px; }
   .testimonial-text { font-size: 1rem; }
   .nav-logo .logo-text .sub { display: none; }
 }
+.welcome-photo { max-width: 440px; }
+.welcome-photo img { aspect-ratio: 1 / 1; object-fit: cover; object-position: center 20%; }
+.welcome-photo::before { display: none; }
