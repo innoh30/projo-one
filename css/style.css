@@ -1550,3 +1550,147 @@ textarea.form-control { resize: vertical; min-height: 120px; }
 .welcome-photo { max-width: 440px; }
 .welcome-photo img { aspect-ratio: 1 / 1; object-fit: cover; object-position: center 20%; }
 .welcome-photo::before { display: none; }
+/* SCHOOL FEES SECTION */
+
+.fees-section {
+  padding: 80px 20px;
+  background: #f5f7fb;
+}
+
+.fees-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.fees-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-tag {
+  color: #c9a227;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.fees-heading h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  color: #0a2a5e;
+  margin: 12px 0;
+}
+
+.fees-heading p {
+  color: #64748b;
+}
+
+.fees-table-wrapper {
+  overflow-x: auto;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(10, 42, 94, 0.08);
+  border: 1px solid #e5eaf2;
+}
+
+.fees-table {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.fees-table th {
+  background: #0a2a5e;
+  color: white;
+  padding: 16px 12px;
+  font-size: 13px;
+}
+
+.fees-table th:first-child {
+  text-align: left;
+}
+
+.fees-table td {
+  padding: 17px 12px;
+  border-bottom: 1px solid #edf0f5;
+  color: #334155;
+  font-size: 14px;
+}
+
+.fees-table td:first-child {
+  text-align: left;
+  font-weight: 700;
+  color: #0a2a5e;
+}
+
+.fees-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.fees-table tbody tr:hover {
+  background: #eef4ff;
+}
+
+.fees-table td:nth-child(4),
+.fees-table td:nth-child(7),
+.fees-table td:nth-child(10) {
+  font-weight: 800;
+  color: #0a2a5e;
+}
+
+.fees-note {
+  text-align: right;
+  color: #64748b;
+  font-size: 13px;
+  margin: 15px 0 30px;
+}
+
+.fees-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.fees-info-card {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid #e5eaf2;
+  box-shadow: 0 8px 25px rgba(10, 42, 94, 0.05);
+}
+
+.fees-info-card h3 {
+  color: #0a2a5e;
+  margin-bottom: 18px;
+}
+
+.fees-info-card p,
+.fees-info-card li {
+  color: #475569;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.fees-info-card ul {
+  padding-left: 20px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+  .fees-section {
+    padding: 55px 15px;
+  }
+
+  .fees-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fees-info-card {
+    padding: 22px;
+  }
+
+  .fees-note {
+    text-align: left;
+  }
+}
