@@ -9,7 +9,7 @@
   'use strict';
 
   /* --- CONFIG: Edit school WhatsApp number here --- */
-  const WHATSAPP_NUMBER = '254727323001'; 
+  const WHATSAPP_NUMBER = '254798'; 
 
   /* ----- STICKY HEADER ----- */
   const navbar = document.getElementById('navbar');
