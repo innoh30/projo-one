@@ -9,7 +9,7 @@
   'use strict';
 
   /* --- CONFIG: Edit school WhatsApp number here --- */
-  const WHATSAPP_NUMBER = '254798'; 
+  const WHATSAPP_NUMBER = '254794886767'; 
 
   /* ----- STICKY HEADER ----- */
   const navbar = document.getElementById('navbar');
@@ -251,7 +251,7 @@
 
       // Reset form
       admissionForm.reset();
-
+    if (!admissionForm.checkValidity()) { admissionForm.reportValidity(); return; }
       // Open WhatsApp in new tab
       window.open(waUrl, '_blank');
     });
@@ -289,7 +289,7 @@
       window.open(waUrl, '_blank');
     });
   }
-
+     if (!contactForm.checkValidity()) { contactForm.reportValidity(); return; }
   /* ----- ACTIVE NAV LINK BASED ON PAGE ----- */
   const currentPage =
     window.location.pathname.split('/').pop() || 'index.html';
