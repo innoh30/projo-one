@@ -1,5 +1,5 @@
 /* ============================================
-   ST. BENEDICT JUNIOR SECONDARY SCHOOL — MAIN JS
+   ST. Benedict JUNIOR SECONDARY SCHOOL — MAIN JS
    Handles: Mobile menu, Sticky header,
    WhatsApp form, Gallery filter + lightbox,
    Testimonial slider, Scroll animations
@@ -289,7 +289,6 @@
       window.open(waUrl, '_blank');
     });
   }
-     if (!contactForm.checkValidity()) { contactForm.reportValidity(); return; }
   /* ----- ACTIVE NAV LINK BASED ON PAGE ----- */
   const currentPage =
     window.location.pathname.split('/').pop() || 'index.html';
