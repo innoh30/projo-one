@@ -1740,3 +1740,6 @@ textarea.form-control { resize: vertical; min-height: 120px; }
         grid-template-columns: 1fr;
     }
 }
+.nav-links a {
+  white-space: nowrap;
+}
