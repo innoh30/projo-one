@@ -1,5 +1,5 @@
 /* ============================================
-   ST. Benedict JUNIOR SECONDARY SCHOOL — MAIN JS
+   ST. Benedict's JUNIOR SECONDARY SCHOOL — MAIN JS
    Handles: Mobile menu, Sticky header,
    WhatsApp form, Gallery filter + lightbox,
    Testimonial slider, Scroll animations
@@ -227,7 +227,7 @@
       // Build WhatsApp message
       let msg =
         '*NEW ADMISSION APPLICATION*\n' +
-        'St. Benedict junior secondary school\n' +
+        'St. Benedict's junior secondary school\n' +
         '-------------------------------\n' +
         '*Student Name:* ' + studentName + '\n' +
         '*Date of Birth:* ' + dob + '\n' +
@@ -272,7 +272,7 @@
 
       let msg =
         '*NEW ENQUIRY*\n' +
-        'St. Benedict junior secondary school\n' +
+        'St. Benedict's junior secondary school\n' +
         '-------------------------------\n' +
         '*Name:* ' + name + '\n' +
         '*Phone:* ' + phone + '\n' +

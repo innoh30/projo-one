@@ -1,5 +1,5 @@
 /* ============================================
-   ST. Benedict primary and junior secondary school STYLES
+   ST. Benedict's primary and junior secondary school STYLES
     School Website Design System
    ============================================ */
 
@@ -1742,4 +1742,9 @@ textarea.form-control { resize: vertical; min-height: 120px; }
 }
 .nav-links a {
   white-space: nowrap;
+}
+/* TEMPORARY TEST */
+.reveal {
+  opacity: 1 !important;
+  transform: none !important;
 }
