@@ -9,7 +9,7 @@
   'use strict';
 
   /* --- CONFIG: Edit school WhatsApp number here --- */
-  const WHATSAPP_NUMBER = '254794886767'; 
+  const WHATSAPP_NUMBER = '254746696897'; 
 
   /* ----- STICKY HEADER ----- */
   const navbar = document.getElementById('navbar');
@@ -242,16 +242,23 @@
         '?text=' + encodeURIComponent(msg);
 
       // Show success message
+      // Check form validity before doing anything else
+      if (!admissionForm.checkValidity()) {
+        admissionForm.reportValidity();
+        return;
+      }
+
+      // Open WhatsApp
+      window.open(waUrl, '_blank');
+
+      // Show success message
       if (formSuccess) {
         formSuccess.classList.add('show');
         formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }
 
-      // Reset form
+      // Reset form after submission
       admissionForm.reset();
-    if (!admissionForm.checkValidity()) { admissionForm.reportValidity(); return; }
-      // Open WhatsApp in new tab
-      window.open(waUrl, '_blank');
     });
   }
 
