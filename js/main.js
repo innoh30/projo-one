@@ -216,7 +216,6 @@
 
       const data = new FormData(admissionForm);
       const studentName = (data.get('studentName') || '').toString().trim();
-      const dob = (data.get('dob') || '').toString().trim();
       const gender = (data.get('gender') || '').toString().trim();
       const classApplying = (data.get('classApplying') || '').toString().trim();
       const prevSchool = (data.get('prevSchool') || '').toString().trim();
@@ -227,10 +226,9 @@
       // Build WhatsApp message
       let msg =
         '*NEW ADMISSION APPLICATION*\n' +
-        'St. Benedict's junior secondary school\n' +
+        "St. Benedict's primary & junior secondary school\n" +
         '-------------------------------\n' +
         '*Student Name:* ' + studentName + '\n' +
-        '*Date of Birth:* ' + dob + '\n' +
         '*Gender:* ' + gender + '\n' +
         '*Class Applying For:* ' + classApplying + '\n' +
         '*Previous School:* ' + prevSchool + '\n' +
@@ -272,7 +270,7 @@
 
       let msg =
         '*NEW ENQUIRY*\n' +
-        'St. Benedict's junior secondary school\n' +
+        "St. Benedict's  primary & junior secondary school\n" +
         '-------------------------------\n' +
         '*Name:* ' + name + '\n' +
         '*Phone:* ' + phone + '\n' +
